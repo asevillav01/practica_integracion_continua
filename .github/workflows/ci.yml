@@ -19,4 +19,4 @@ jobs:
             - name: Compilar con javac
             run: |
                 mkdir compilados
-                javac -d compilados fuentes/com/iescastelar*.java
+                javac -d compilados fuentes/com/iescastelar/*.java
